@@ -1,0 +1,172 @@
+Image 1/14: baboon.png
+  Original vs LowRes    : PSNR=22.29 dB, SSIM=0.6067
+  Original vs Predicted : PSNR=23.96 dB, SSIM=0.7574
+  Improvement           : ΔPSNR=+1.67 dB, ΔSSIM=+0.1506
+
+Image 2/14: barbara.png
+  Original vs LowRes    : PSNR=25.37 dB, SSIM=0.7816
+  Original vs Predicted : PSNR=27.04 dB, SSIM=0.8656
+  Improvement           : ΔPSNR=+1.67 dB, ΔSSIM=+0.0840
+
+Image 3/14: bridge.png
+  Original vs LowRes    : PSNR=24.99 dB, SSIM=0.7251
+  Original vs Predicted : PSNR=27.36 dB, SSIM=0.8507
+  Improvement           : ΔPSNR=+2.38 dB, ΔSSIM=+0.1257
+
+Image 4/14: coastguard.png
+  Original vs LowRes    : PSNR=26.14 dB, SSIM=0.6865
+  Original vs Predicted : PSNR=28.93 dB, SSIM=0.8321
+  Improvement           : ΔPSNR=+2.78 dB, ΔSSIM=+0.1456
+
+Image 5/14: comic.png
+  Original vs LowRes    : PSNR=22.80 dB, SSIM=0.7815
+  Original vs Predicted : PSNR=26.56 dB, SSIM=0.9131
+  Improvement           : ΔPSNR=+3.76 dB, ΔSSIM=+0.1316
+
+Image 6/14: face.png
+  Original vs LowRes    : PSNR=32.08 dB, SSIM=0.8143
+  Original vs Predicted : PSNR=33.99 dB, SSIM=0.8702
+  Improvement           : ΔPSNR=+1.92 dB, ΔSSIM=+0.0559
+
+Image 7/14: flowers.png
+  Original vs LowRes    : PSNR=26.74 dB, SSIM=0.8395
+  Original vs Predicted : PSNR=31.15 dB, SSIM=0.9251
+  Improvement           : ΔPSNR=+4.42 dB, ΔSSIM=+0.0855
+
+Image 8/14: foreman.png
+  Original vs LowRes    : PSNR=28.98 dB, SSIM=0.9140
+  Original vs Predicted : PSNR=32.72 dB, SSIM=0.9571
+  Improvement           : ΔPSNR=+3.74 dB, ΔSSIM=+0.0431
+
+Image 9/14: lenna.png
+  Original vs LowRes    : PSNR=30.96 dB, SSIM=0.8678
+  Original vs Predicted : PSNR=34.86 dB, SSIM=0.9161
+  Improvement           : ΔPSNR=+3.90 dB, ΔSSIM=+0.0483
+
+Image 10/14: man.png
+  Original vs LowRes    : PSNR=26.33 dB, SSIM=0.7806
+  Original vs Predicted : PSNR=29.14 dB, SSIM=0.8719
+  Improvement           : ΔPSNR=+2.81 dB, ΔSSIM=+0.0913
+
+Image 11/14: monarch.png
+  Original vs LowRes    : PSNR=28.80 dB, SSIM=0.9326
+  Original vs Predicted : PSNR=35.04 dB, SSIM=0.9693
+  Improvement           : ΔPSNR=+6.24 dB, ΔSSIM=+0.0368
+
+Image 12/14: pepper.png
+  Original vs LowRes    : PSNR=30.11 dB, SSIM=0.8707
+  Original vs Predicted : PSNR=33.03 dB, SSIM=0.9053
+  Improvement           : ΔPSNR=+2.91 dB, ΔSSIM=+0.0346
+
+Image 13/14: ppt3.png
+  Original vs LowRes    : PSNR=23.78 dB, SSIM=0.9053
+  Original vs Predicted : PSNR=28.63 dB, SSIM=0.9545
+  Improvement           : ΔPSNR=+4.86 dB, ΔSSIM=+0.0492
+
+Image 14/14: zebra.png
+  Original vs LowRes    : PSNR=26.32 dB, SSIM=0.8415
+  Original vs Predicted : PSNR=31.75 dB, SSIM=0.9390
+  Improvement           : ΔPSNR=+5.43 dB, ΔSSIM=+0.0975
+
+======================================================================
+SUMMARY STATISTICS — Set14 (Scale ×2)
+======================================================================
+Original vs Low-Res:
+  PSNR : 26.83 ± 2.89 dB
+  SSIM : 0.8105 ± 0.0887
+Original vs Predicted:
+  PSNR : 30.30 ± 3.30 dB
+  SSIM : 0.8948 ± 0.0557
+Improvement:
+  ΔPSNR: +3.46 dB
+  ΔSSIM: +0.0843
+======================================================================
+
+
+======================================================================
+Evaluating model: model_x3_final.pth
+Test set: test_dataset/Set14 | Scale: ×3
+======================================================================
+
+Image 1/14: baboon.png
+  Original vs LowRes    : PSNR=21.22 dB, SSIM=0.4908
+  Original vs Predicted : PSNR=22.00 dB, SSIM=0.6211
+  Improvement           : ΔPSNR=+0.79 dB, ΔSSIM=+0.1303
+
+Image 2/14: barbara.png
+  Original vs LowRes    : PSNR=24.21 dB, SSIM=0.7137
+  Original vs Predicted : PSNR=25.30 dB, SSIM=0.7859
+  Improvement           : ΔPSNR=+1.09 dB, ΔSSIM=+0.0722
+
+Image 3/14: bridge.png
+  Original vs LowRes    : PSNR=23.35 dB, SSIM=0.5999
+  Original vs Predicted : PSNR=24.85 dB, SSIM=0.7286
+  Improvement           : ΔPSNR=+1.49 dB, ΔSSIM=+0.1287
+
+Image 4/14: coastguard.png
+  Original vs LowRes    : PSNR=24.57 dB, SSIM=0.5608
+  Original vs Predicted : PSNR=25.74 dB, SSIM=0.6606
+  Improvement           : ΔPSNR=+1.17 dB, ΔSSIM=+0.0998
+
+Image 5/14: comic.png
+  Original vs LowRes    : PSNR=20.71 dB, SSIM=0.6382
+  Original vs Predicted : PSNR=22.96 dB, SSIM=0.7932
+  Improvement           : ΔPSNR=+2.25 dB, ΔSSIM=+0.1550
+
+Image 6/14: face.png
+  Original vs LowRes    : PSNR=30.69 dB, SSIM=0.7620
+  Original vs Predicted : PSNR=32.08 dB, SSIM=0.8163
+  Improvement           : ΔPSNR=+1.38 dB, ΔSSIM=+0.0542
+
+Image 7/14: flowers.png
+  Original vs LowRes    : PSNR=24.55 dB, SSIM=0.7468
+  Original vs Predicted : PSNR=27.59 dB, SSIM=0.8497
+  Improvement           : ΔPSNR=+3.04 dB, ΔSSIM=+0.1030
+
+Image 8/14: foreman.png
+  Original vs LowRes    : PSNR=26.76 dB, SSIM=0.8669
+  Original vs Predicted : PSNR=29.82 dB, SSIM=0.9214
+  Improvement           : ΔPSNR=+3.06 dB, ΔSSIM=+0.0545
+
+Image 9/14: lenna.png
+  Original vs LowRes    : PSNR=28.68 dB, SSIM=0.8118
+  Original vs Predicted : PSNR=31.77 dB, SSIM=0.8720
+  Improvement           : ΔPSNR=+3.10 dB, ΔSSIM=+0.0602
+
+Image 10/14: man.png
+  Original vs LowRes    : PSNR=24.65 dB, SSIM=0.6882
+  Original vs Predicted : PSNR=26.75 dB, SSIM=0.7889
+  Improvement           : ΔPSNR=+2.09 dB, ΔSSIM=+0.1007
+
+Image 11/14: monarch.png
+  Original vs LowRes    : PSNR=26.40 dB, SSIM=0.8923
+  Original vs Predicted : PSNR=30.78 dB, SSIM=0.9411
+  Improvement           : ΔPSNR=+4.38 dB, ΔSSIM=+0.0488
+
+Image 12/14: pepper.png
+  Original vs LowRes    : PSNR=28.05 dB, SSIM=0.8290
+  Original vs Predicted : PSNR=30.53 dB, SSIM=0.8727
+  Improvement           : ΔPSNR=+2.48 dB, ΔSSIM=+0.0437
+
+Image 13/14: ppt3.png
+  Original vs LowRes    : PSNR=21.33 dB, SSIM=0.8368
+  Original vs Predicted : PSNR=24.73 dB, SSIM=0.9079
+  Improvement           : ΔPSNR=+3.40 dB, ΔSSIM=+0.0712
+
+Image 14/14: zebra.png
+  Original vs LowRes    : PSNR=23.15 dB, SSIM=0.7097
+  Original vs Predicted : PSNR=27.42 dB, SSIM=0.8499
+  Improvement           : ΔPSNR=+4.27 dB, ΔSSIM=+0.1402
+
+======================================================================
+SUMMARY STATISTICS — Set14 (Scale ×3)
+======================================================================
+Original vs Low-Res:
+  PSNR : 24.88 ± 2.85 dB
+  SSIM : 0.7248 ± 0.1157
+Original vs Predicted:
+  PSNR : 27.31 ± 3.14 dB
+  SSIM : 0.8149 ± 0.0909
+Improvement:
+  ΔPSNR: +2.43 dB
+  ΔSSIM: +0.0902
